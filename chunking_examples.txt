@@ -1,0 +1,14 @@
+# Example 1: Simple Text
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+# Example 2: Overlapping Chunks
+The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.
+
+# Example 3: Long Paragraph
+In the beginning, there was a word, and the word was with the creator. The word traveled through time and space, connecting people, ideas, and emotions. It was the foundation of communication, the bridge between minds, and the spark of innovation.
+
+# Example 4: Special Characters
+@#$%^&*()_+[]{}|;:',.<>?/`~!
+
+# Example 5: Mixed Content
+12345 abcde FGHIJ klmno PQRST uvwxy Z1234!@#$%
